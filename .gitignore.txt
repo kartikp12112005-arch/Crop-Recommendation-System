@@ -1,0 +1,9 @@
+# Model files
+*.pkl
+*.joblib
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+venv/
